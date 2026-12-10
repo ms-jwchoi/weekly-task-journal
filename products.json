@@ -74,6 +74,11 @@
       "name": "이지메일",
       "alias": "",
       "note": ""
+    },
+    {
+      "name": "이지셀러",
+      "alias": "ezSeller",
+      "note": ""
     }
   ]
 }
